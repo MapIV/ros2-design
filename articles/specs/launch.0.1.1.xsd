@@ -554,6 +554,11 @@
           <xs:documentation xml:lang="en"> Name of the ROS parameter to be set. </xs:documentation>
         </xs:annotation>
       </xs:attribute>
+      <xs:attribute name="allow_substs" type="xs:boolean" use="optional">
+        <xs:annotation>
+          <xs:documentation xml:lang="en"> Whether to allow substitution. </xs:documentation>
+        </xs:annotation>
+      </xs:attribute>
       <xs:attribute name="value" type="xs:string" use="optional">
         <xs:annotation>
           <xs:documentation xml:lang="en"> Value or list of values to set the the ROS parameter with. </xs:documentation>
