@@ -87,6 +87,11 @@
           <xs:documentation xml:lang="en"> Value for the launch configuration variable. </xs:documentation>
         </xs:annotation>
       </xs:attribute>
+      <xs:attribute name="if" type="xs:string" use="optional">
+        <xs:annotation>
+          <xs:documentation xml:lang="en"> A predicate to condition launch inclusion i.e. only do so if the predicate evaluates to a truthy value. </xs:documentation>
+        </xs:annotation>
+      </xs:attribute>
     </xs:complexType>
   </xs:element>
 
